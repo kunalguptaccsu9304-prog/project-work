@@ -8,7 +8,7 @@
 /* 2. Page Defaults */
 body {
   font-family: Arial, Helvetica, sans-serif;
-  background-color: #f4f6f8;
+  background-color: #126dc7;
   color: #333333;
   line-height: 1.6;
   padding: 20px;
@@ -18,7 +18,7 @@ body {
 .container {
   max-width: 800px;
   margin: 0 auto;
-  background: #ffffff;
+  background: #cf0a0a;
   padding: 30px;
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
@@ -26,7 +26,7 @@ body {
 
 /* 4. Typography */
 h1 {
-  color: #1a73e8;
+  color: #1ae82b;
   margin-bottom: 10px;
 }
 
